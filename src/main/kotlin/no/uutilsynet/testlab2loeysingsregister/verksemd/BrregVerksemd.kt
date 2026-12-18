@@ -6,7 +6,7 @@ data class BrregVerksemd(
     val organisasjonsform: Organisasjonsform,
     val postadresse: Postadresse?,
     val naeringskode1: Naeringskode,
-    val antallAnsatte: Int,
+    val antallAnsatte: Int?,
     val overordnetEnhet: String?,
     val forretningsadresse: Postadresse,
     val institusjonellSektorkode: InstitusjonellSektorKode,
